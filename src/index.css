@@ -1,0 +1,58 @@
+
+body{
+    height: 100vh;
+    overflow: hidden;
+}
+main {
+    min-height: 100vh;
+    display: flex;
+    place-content: center;
+    background-color: #fff;
+}
+
+form {
+    padding: 5px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    margin: auto;
+}
+form div {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    border: none;
+    outline: 3px solid #1f5f9e;
+    padding: 5px 8px;
+    border-radius: 5px;
+}
+button {
+    background-color: blue;
+    color: white;
+    padding: 8px 18px;    
+    border-radius: 5px;
+    width: fit-content;
+    margin: auto;
+    border: none;
+    cursor: pointer;
+    transition: all .2s ease-in-out;
+}
+
+button:active{
+    scale: 0.9;
+}
+
+
+.input-error > input{
+    outline: 3px solid red;
+}
+.input-error > .error-msg {
+    color: red;
+    margin: 8px 0 0;
+}
+.input-success > input {
+    outline: 3px solid green;
+}
